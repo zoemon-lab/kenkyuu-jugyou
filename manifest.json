@@ -1,0 +1,27 @@
+{
+  "name": "ケンキュウジュギョウ｜研究授業の参観メモと協議会の付箋整理",
+  "short_name": "ケンキュウジュギョウ",
+  "description": "研究授業を見ながら、発問・生徒の反応・板書・支援などをタップして、時刻つきでメモ。見終わったら「よい・気になる・提案」の付箋になり、協議会のボードで動かしてまとめられます。ほかの先生の付箋もコードで合流。授業者へのお礼と学びのまとめ、参観記",
+  "id": "/kenkyuu-jugyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be185d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
